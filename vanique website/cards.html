@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Print & Publication</title>
+<link href="css/cards.css" rel="stylesheet"/>
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <a class="nav-logo" href="#">
+    <img src="image/horizon logo.png" alt="Vanique Logo">
+  </a>
+  <ul class="nav-links">
+    <li><a href="home.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="#" class="active">Service</a></li>
+    <li><a href="shop.html">Shop</a></li>
+  </ul>
+  <a href="service.html#contact" class="nav-cta">Start Project</a>
+</nav>
+
+<!-- SERVICE HERO -->
+<div id="service-hero">
+  <div class="service-hero-inner">
+    <div class="hero-image-col">
+      <div class="hero-artwork">
+        <img src="image/cards-thumbnail.jpg" alt="cards">
+      </div>
+    </div>
+    <div class="hero-content-col">
+        <h1>
+          <span class="gold">Print & Publication</span><br/>
+          PROCESS</h1>
+    </div>
+  </div>
+</div>
+
+<!-- BRANDING INTRO -->
+<section id="branding-intro">
+  <div class="branding-intro-inner">
+    <h2 class="reveal">Publication</h2>
+    <p class="reveal" style="transition-delay:.12s">
+      Paper weight, texture, binding style, ink finishes, and page-turning rhythm engage touch and smell alongside sight, creating a memorable sensory bond with a brand or story. Because print cannot be silently edited or deleted after distribution, readers naturally associate well-crafted publications with accountability and professionalism. Print requires no batteries, internet connection, or technical literacy, ensuring vital information reaches audiences in transit, rural areas, or offline environments.
+    </p>
+  </div>
+</section>
+
+<!-- BRANDS WE'VE COMPLETED -->
+<section id="portfolio">
+  <h2 class="portfolio-heading reveal">Print & Publication Designs</h2>
+  <div class="portfolio-grid">
+    <div class="portfolio-item t1 reveal">
+      <div class="tile-inner">
+        <img src="image/print1.jpg" alt="print1">
+      </div>
+    </div>
+    <div class="portfolio-item t1 reveal">
+      <div class="tile-inner">
+        <img src="image/print2.jpg" alt="print2">
+      </div>
+    </div>
+    <div class="portfolio-item t1 reveal">
+      <div class="tile-inner">
+        <img src="image/print3.jpg" alt="print3">
+      </div>
+    </div>
+    <div class="portfolio-item t1 reveal">
+      <div class="tile-inner">
+        <img src="image/print4.jpg" alt="print4">
+      </div>
+    </div>
+    <div class="portfolio-item t1 reveal">
+      <div class="tile-inner">
+        <img src="image/billboard.jpg" alt="print5">
+      </div>
+    </div>
+    <div class="portfolio-item t1 reveal">
+      <div class="tile-inner">
+        <img src="image/print6.jpg" alt="print6">
+      </div>
+    </div>
+    
+  </div>
+  <div class="back-top-row reveal">
+    <button class="back-top-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑ Back to Top</button>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <h2 class="cta-label reveal">LET'S TALK ABOUT YOUR PROJECT</h2>
+  <div class="cta-arrow-circle">↓</div>
+  <div class="cta-form reveal">
+    <input class="cta-input" type="email" placeholder="Your email address…" />
+    <a href="service.html#contact" class="cta-submit">Send →</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-cols">
+    <div class="footer-col">
+      <h4>Our Store</h4>
+      <a href="service.html">Service</a>
+      <a href="shop.html">Shop</a>
+    </div>
+    <div class="footer-col">
+      <h4>Get in Touch</h4>
+      <p>Phone: 913-207-9038</p>
+      <p>Email: vanique.designer@gmail.com</p>
+    </div>
+    <div class="footer-col">
+      <h4>Stay Connect</h4>
+      <a href="https://www.facebook.com/vaniquedesign">fb: /vaniquedesign</a>
+      <a href="https://www.instagram.com/van.creates/">ig: @vanique.co</a>
+    </div>
+    <div class="footer-col">
+      <h4>Working Hours</h4>
+      <p>Mon–Fri: 10:00 AM – 8:00 PM</p>
+      <p>Sat: 10:00 AM – 2:00 PM</p>
+      <p>Sunday: Off</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    Copyright ©2025 · Vanique LLC | All Rights Reserved
+  </div>
+</footer>
+
+<script>
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.08 });
+  reveals.forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
