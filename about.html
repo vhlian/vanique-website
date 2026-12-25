@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>About Page</title>
+<link href="css/about.css" rel="stylesheet"/>
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <a class="nav-logo" href="#">
+    <img src="image/horizon logo.png" alt="Vanique Logo">
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="#hero" class="active">About</a></li>
+    <li><a href="service.html">Service</a></li>
+    <li><a href="shop.html">Shop</a></li>
+  </ul>
+  <a href="service.html#contact" class="nav-cta">Start Project</a>
+</nav>
+
+<!-- ABOUT HERO -->
+<section id="about-hero">
+  <div class="about-hero-inner">
+    <div class="about-hero-text">
+      <h1 class="about-tag">ABOUT US . . .</h1>
+      <p class="about-intro">
+        We are a creative studio dedicated to transforming ideas into meaningful visual experiences. From graphic design and original artworks to custom clothing, we combine creativity, strategy, and attention to detail to deliver work that reflects each client’s unique identity. Our goal is to create designs that not only look great but also leave a lasting impression.
+      </p>
+    </div>
+    <div class="about-deco">
+      <!-- Decorative abstract swoosh / checkmark -->
+      <img src="image/cover png.png" alt="lgo cover">
+    </div>
+  </div>
+</section>
+
+<!-- MISSION -->
+<section id="mission">
+  <div class="mission-inner">
+    <div class="mission-left reveal">
+      <h2>OUR MISSION</h2>
+    </div>
+    <div class="mission-right reveal" style="transition-delay:.15s">
+      <p>Our mission is to create thoughtful and high-quality creative solutions that inspire, connect, and bring ideas to life. We strive to help individuals and brands express themselves through design, art, and apparel that stands out with purpose and originality.</p>
+    </div>
+  </div>
+</section>
+
+<!-- VALUES -->
+<section id="values">
+  <div class="values-inner">
+    <div class="values-heading reveal">OUR VALUES</div>
+    <div class="values-grid">
+
+      <div class="value-card reveal" style="transition-delay:.05s">
+        <h3>Creativity</h3>
+        <p>We believe original ideas create meaningful experiences. We use creativity to bring fresh and unique concepts to every project.</p>
+      </div>
+
+      <div class="value-card reveal" style="transition-delay:.12s">
+        <h3>Quality</h3>
+        <p>We focus on delivering work with care, precision, and excellence. Every detail matters to ensure the best possible results.</p>
+      </div>
+
+      <div class="value-card reveal" style="transition-delay:.19s">
+        <h3>Authenticity</h3>
+        <p>Every project should reflect a unique story and identity. We create work that stays true to each client’s vision and purpose.</p>
+      </div>
+
+      <div class="value-card reveal" style="transition-delay:.26s">
+        <h3>Commitment</h3>
+        <p>We value trust, communication, and lasting relationships. We are dedicated to providing reliable service and consistent support.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div id="stats">
+  <div class="stat reveal">
+    <div class="stat-number">100+</div>
+    <div class="stat-label">Successful Projects</div>
+  </div>
+  <div class="stat reveal" style="transition-delay:.1s">
+    <div class="stat-number">5</div>
+    <div class="stat-label">Years in Business</div>
+  </div>
+  <div class="stat reveal" style="transition-delay:.2s">
+    <div class="stat-number">4.8</div>
+    <div class="stat-label">Client Satisfaction</div>
+  </div>
+</div>
+
+<!-- CTA -->
+<section id="cta">
+  <h2 class="section-label reveal">LET'S TALK ABOUT YOUR PROJECT</h2>
+  <div class="cta-arrow-circle">↓</div>
+  <div class="cta-form reveal">
+    <input class="cta-input" type="email" placeholder="Your email address…" />
+    <a href="service.html#contact" class="cta-submit">Send →</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-cols">
+    <div class="footer-col">
+      <h4>Our Store</h4>
+      <a href="service.html">Service</a>
+      <a href="shop.html">Shop</a>
+    </div>
+    <div class="footer-col">
+      <h4>Get in Touch</h4>
+      <p>Phone: 913-207-9038</p>
+      <p>Email: vanique.designer@gmail.com</p>
+    </div>
+    <div class="footer-col">
+      <h4>Stay Connect</h4>
+      <a href="https://www.facebook.com/vaniquedesign">fb: /vaniquedesign</a>
+      <a href="https://www.instagram.com/van.creates/">ig: @vanique.co</a>
+    </div>
+    <div class="footer-col">
+      <h4>Working Hours</h4>
+      <p>Mon–Fri: 10:00 AM – 8:00 PM</p>
+      <p>Sat: 10:00 AM – 2:00 PM</p>
+      <p>Sunday: Off</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    Copyright ©2025 · Vanique LLC | All Rights Reserved
+  </div>
+</footer>
+
+<script>
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  reveals.forEach(el => observer.observe(el));
+</script>
+</body>
+</html>

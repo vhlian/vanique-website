@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Artwork</title>
+<link href="css/artwork.css" rel="stylesheet"/>
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <a class="nav-logo" href="#">
+    <img src="image/horizon logo.png" alt="Vanique Logo">
+  </a>
+  <ul class="nav-links">
+    <li><a href="home.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="service.html">Service</a></li>
+    <li><a href="#" class="active">Shop</a></li>
+  </ul>
+  <div class="nav-cart" id="navCart">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+      <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+    </svg>
+    CART <span class="cart-count" id="cartCount">0</span>
+  </div>
+</nav>
+
+<!-- PAGINATION BAR TOP -->
+<div class="pagination-bar">
+  <button class="page-btn disabled" id="prevBtn">&#x3C; Prev</button>
+  <button class="page-btn" id="nextBtn">Next &#x3E;</button>
+</div>
+
+<!-- PRODUCT GRID -->
+<section id="listings">
+  <div class="product-grid" id="productGrid">
+
+    <!-- Row 1: lifestyle / mood shots -->
+
+    <!-- Card 1 -->
+    <div class="product-thumb-wrap"
+     data-image="images/desert-horizon.jpg"
+     data-title="Desert Horizon">
+
+      <img
+        class="product-image"
+        src="images/desert-horizon.jpg"
+        alt="Desert Horizon artwork">
+    </div>
+
+    <div class="product-info">
+      <div class="product-label">Desert Horizon</div>
+      <div class="product-price">FROM <span>$100 USD</span>
+      </div>
+      <div class="product-buttons">
+        <button class="cart-btn">Add to Cart </button>
+        <a
+            class="buy-btn"
+            href="https://buy.stripe.com/YOUR_LINK"
+            target="_blank"
+        >
+            Buy Now
+        </a>
+
+      </div>
+  </div>
+
+    <!-- Card 2 -->
+    <div class="product-card reveal" style="transition-delay:.07s" data-name="Gallery Wall">
+      <div class="product-thumb-wrap">
+        <div class="art-scene scene-gallery"></div>
+        <div class="add-overlay">
+          <button class="add-btn">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <div class="product-label">Name of Art</div>
+        <div class="product-price">FROM <span>$ 100 USD</span></div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="product-card reveal" style="transition-delay:.14s" data-name="Shelf Study">
+      <div class="product-thumb-wrap">
+        <div class="art-scene scene-shelf"></div>
+        <div class="add-overlay">
+          <button class="add-btn">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <div class="product-label">Name of Art</div>
+        <div class="product-price">FROM <span>$ 100 USD</span></div>
+      </div>
+    </div>
+
+    <!-- Rows 2–4: framed print on desk macro shots -->
+
+    <!-- helper macro to generate framed cards: done inline below -->
+
+    <!-- Row 2 -->
+    <div class="product-card reveal" style="transition-delay:.04s" data-name="Warm Abstract I">
+      <div class="product-thumb-wrap">
+        <div class="art-scene scene-framed">
+          <div class="frame-print"><div class="frame-inner print-warm"></div></div>
+          <div class="desk-mug"></div>
+          <div class="desk-books"></div>
+        </div>
+        <div class="add-overlay"><button class="add-btn">Add to Cart</button></div>
+      </div>
+      <div class="product-info">
+        <div class="product-label">Name of Art</div>
+        <div class="product-price">FROM <span>$ 100 USD</span></div>
+      </div>
+    </div>
+
+    <div class="product-card reveal" style="transition-delay:.11s" data-name="Sand Dunes II">
+      <div class="product-thumb-wrap">
+        <div class="art-scene scene-framed">
+          <div class="frame-print"><div class="frame-inner print-sand"></div></div>
+          <div class="desk-mug"></div>
+          <div class="desk-books"></div>
+        </div>
+        <div class="add-overlay"><button class="add-btn">Add to Cart</button></div>
+      </div>
+      <div class="product-info">
+        <div class="product-label">Name of Art</div>
+        <div class="product-price">FROM <span>$ 100 USD</span></div>
+      </div>
+    </div>
+
+    <div class="product-card reveal" style="transition-delay:.18s" data-name="Burnt Sienna III">
+      <div class="product-thumb-wrap">
+        <div class="art-scene scene-framed">
+          <div class="frame-print"><div class="frame-inner print-burnt"></div></div>
+          <div class="desk-mug"></div>
+          <div class="desk-books"></div>
+        </div>
+        <div class="add-overlay"><button class="add-btn">Add to Cart</button></div>
+      </div>
+      <div class="product-info">
+        <div class="product-label">Name of Art</div>
+        <div class="product-price">FROM <span>$ 100 USD</span></div>
+      </div>
+    </div>
+
+    <!-- Row 3 -->
+    <div class="product-card reveal" style="transition-delay:.06s" data-name="Golden Hour IV">
+      <div class="product-thumb-wrap">
+        <div class="art-scene scene-framed">
+          <div class="frame-print"><div class="frame-inner print-golden"></div></div>
+          <div class="desk-mug"></div>
+          <div class="desk-books"></div>
+        </div>
+        <div class="add-overlay"><button class="add-btn">Add to Cart</button></div>
+      </div>
+      <div class="product-info">
+        <div class="product-label">Name of Art</div>
+        <div class="product-price">FROM <span>$ 100 USD</span></div>
+      </div>
+    </div>
+
+    <div class="product-card reveal" style="transition-delay:.13s" data-name="Warm Abstract V">
+      <div class="product-thumb-wrap">
+        <div class="art-scene scene-framed">
+          <div class="frame-print"><div class="frame-inner print-warm"></div></div>
+          <div class="desk-mug"></div>
+          <div class="desk-books"></div>
+        </div>
+        <div class="add-overlay"><button class="add-btn">Add to Cart</button></div>
+      </div>
+      <div class="product-info">
+        <div class="product-label">Name of Art</div>
+        <div class="product-price">FROM <span>$ 100 USD</span></div>
+      </div>
+    </div>
+
+    <div class="product-card reveal" style="transition-delay:.2s" data-name="Sand Dunes VI">
+      <div class="product-thumb-wrap">
+        <div class="art-scene scene-framed">
+          <div class="frame-print"><div class="frame-inner print-sand"></div></div>
+          <div class="desk-mug"></div>
+          <div class="desk-books"></div>
+        </div>
+        <div class="add-overlay"><button class="add-btn">Add to Cart</button></div>
+      </div>
+      <div class="product-info">
+        <div class="product-label">Name of Art</div>
+        <div class="product-price">FROM <span>$ 100 USD</span></div>
+      </div>
+    </div>
+
+    <!-- Row 4 -->
+    <div class="product-card reveal" style="transition-delay:.05s" data-name="Burnt Sienna VII">
+      <div class="product-thumb-wrap">
+        <div class="art-scene scene-framed">
+          <div class="frame-print"><div class="frame-inner print-burnt"></div></div>
+          <div class="desk-mug"></div>
+          <div class="desk-books"></div>
+        </div>
+        <div class="add-overlay"><button class="add-btn">Add to Cart</button></div>
+      </div>
+      <div class="product-info">
+        <div class="product-label">Name of Art</div>
+        <div class="product-price">FROM <span>$ 100 USD</span></div>
+      </div>
+    </div>
+
+    <div class="product-card reveal" style="transition-delay:.12s" data-name="Golden Hour VIII">
+      <div class="product-thumb-wrap">
+        <div class="art-scene scene-framed">
+          <div class="frame-print"><div class="frame-inner print-golden"></div></div>
+          <div class="desk-mug"></div>
+          <div class="desk-books"></div>
+        </div>
+        <div class="add-overlay"><button class="add-btn">Add to Cart</button></div>
+      </div>
+      <div class="product-info">
+        <div class="product-label">Name of Art</div>
+        <div class="product-price">FROM <span>$ 100 USD</span></div>
+      </div>
+    </div>
+
+    <div class="product-card reveal" style="transition-delay:.19s" data-name="Warm Abstract IX">
+      <div class="product-thumb-wrap">
+        <div class="art-scene scene-framed">
+          <div class="frame-print"><div class="frame-inner print-warm"></div></div>
+          <div class="desk-mug"></div>
+          <div class="desk-books"></div>
+        </div>
+        <div class="add-overlay"><button class="add-btn">Add to Cart</button></div>
+      </div>
+      <div class="product-info">
+        <div class="product-label">Name of Art</div>
+        <div class="product-price">FROM <span>$ 100 USD</span></div>
+      </div>
+    </div>
+
+  </div><!-- /product-grid -->
+
+  <!-- bottom page dots -->
+  <div class="pagination-bottom">
+    <div class="page-dot active" data-page="1"></div>
+    <div class="page-dot" data-page="2"></div>
+    <div class="page-dot" data-page="3"></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-cols">
+    <div class="footer-col">
+      <h4>Our Store</h4>
+      <a href="service.html">Service</a>
+      <a href="shop.html">Shop</a>
+    </div>
+    <div class="footer-col">
+      <h4>Get in Touch</h4>
+      <p>Phone: 913-207-9038</p>
+      <p>Email: vanique.designer@gmail.com</p>
+    </div>
+    <div class="footer-col">
+      <h4>Stay Connect</h4>
+      <a href="https://www.facebook.com/vaniquedesign">fb: /vaniquedesign</a>
+      <a href="https://www.instagram.com/van.creates/">ig: @vanique.co</a>
+    </div>
+    <div class="footer-col">
+      <h4>Working Hours</h4>
+      <p>Mon–Fri: 10:00 AM – 8:00 PM</p>
+      <p>Sat: 10:00 AM – 2:00 PM</p>
+      <p>Sunday: Off</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    Copyright ©2025 · Vanique LLC | All Rights Reserved
+  </div>
+</footer>
+
+<!-- TOAST -->
+<div class="toast" id="toast">Added <strong id="toastName"></strong> to cart</div>
+
+<script>
+  /* ── scroll reveal ── */
+  const reveals = document.querySelectorAll('.reveal');
+  const revealObserver = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.06 });
+  reveals.forEach(el => revealObserver.observe(el));
+
+  /* ── cart logic ── */
+  let cartTotal = 0;
+  const cartCountEl = document.getElementById('cartCount');
+  const toast = document.getElementById('toast');
+  const toastName = document.getElementById('toastName');
+  let toastTimer;
+
+  function showToast(name) {
+    toastName.textContent = name;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove('show'), 2400);
+  }
+
+  function bumpCart() {
+    cartCountEl.classList.add('bump');
+    setTimeout(() => cartCountEl.classList.remove('bump'), 300);
+  }
+
+  document.querySelectorAll('.add-btn').forEach(btn => {
+    btn.addEventListener('click', e => {
+      e.stopPropagation();
+      cartTotal++;
+      cartCountEl.textContent = cartTotal;
+      bumpCart();
+      const card = btn.closest('.product-card');
+      showToast(card.dataset.name || 'item');
+    });
+  });
+
+  /* ── pagination ── */
+  const prevBtn = document.getElementById('prevBtn');
+  const nextBtn = document.getElementById('nextBtn');
+  const dots = document.querySelectorAll('.page-dot');
+  let currentPage = 1;
+  const totalPages = 3;
+
+  function setPage(p) {
+    currentPage = p;
+    dots.forEach(d => d.classList.toggle('active', parseInt(d.dataset.page) === p));
+    prevBtn.classList.toggle('disabled', p === 1);
+    nextBtn.classList.toggle('disabled', p === totalPages);
+    window.scrollTo({ top: 56, behavior: 'smooth' });
+  }
+
+  prevBtn.addEventListener('click', () => { if (currentPage > 1) setPage(currentPage - 1); });
+  nextBtn.addEventListener('click', () => { if (currentPage < totalPages) setPage(currentPage + 1); });
+  dots.forEach(d => d.addEventListener('click', () => setPage(parseInt(d.dataset.page))));
+</script>
+</body>
+</html>
